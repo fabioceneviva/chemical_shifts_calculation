@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pdb
+*.silent
+*.out
+*.log
+!examples/**
