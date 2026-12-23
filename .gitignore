@@ -4,4 +4,7 @@ __pycache__/
 *.silent
 *.out
 *.log
+*.xlsx
+*.csv
+pdb_list.txt
 !examples/**
